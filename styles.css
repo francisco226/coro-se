@@ -180,7 +180,7 @@ nav a:hover {
         #000;
     color: #fff;
     text-align: center;
-    padding: 72px 20px 80px;
+    padding: 72px 20px 48px;
 }
 
 .hero::before {
@@ -209,9 +209,10 @@ nav a:hover {
 
 .btns {
     display: flex;
-    gap: 12px;
+    gap: 24px;
     justify-content: center;
     flex-wrap: wrap;
+    margin-top: 48px;
 }
 
 .btn {
