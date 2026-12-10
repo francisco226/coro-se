@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="utf-8">
+    <title>Coro da Sé Catedral do Porto</title>
+    <meta name="description" content="Site institucional do Coro da Sé Catedral do Porto, com agenda de concertos, apresentação do coro e da equipa, audições e contactos.">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+        <defs>
+            <symbol id="ros" viewBox="0 0 200 200">
+                <g id="pet">
+                    <circle cx="100" cy="30" r="13" fill="#8B247A"/>
+                    <circle cx="87" cy="42" r="12" fill="#FF0000" opacity=".92"/>
+                    <circle cx="113" cy="42" r="12" fill="#FF0000" opacity=".92"/>
+                    <circle cx="100" cy="52" r="12" fill="#26A9E0" opacity=".95"/>
+                    <circle cx="100" cy="70" r="6" fill="#FF0000"/>
+                </g>
+                <use href="#pet" transform="rotate(45 100 100)"/>
+                <use href="#pet" transform="rotate(90 100 100)"/>
+                <use href="#pet" transform="rotate(135 100 100)"/>
+                <use href="#pet" transform="rotate(180 100 100)"/>
+                <use href="#pet" transform="rotate(225 100 100)"/>
+                <use href="#pet" transform="rotate(270 100 100)"/>
+                <use href="#pet" transform="rotate(315 100 100)"/>
+                <circle cx="100" cy="100" r="13" fill="#8B247A"/>
+                <circle cx="100" cy="82" r="3" fill="#8B247A"/>
+                <circle cx="100" cy="118" r="3" fill="#8B247A"/>
+                <circle cx="82" cy="100" r="3" fill="#8B247A"/>
+                <circle cx="118" cy="100" r="3" fill="#8B247A"/>
+            </symbol>
+        </defs>
+    </svg>
+
+    <header>
+        <a class="brand" href="#inicio" aria-label="Coro da Sé Catedral do Porto">
+            <svg viewBox="0 0 200 200"><use href="#ros"/></svg>
+            <span>Coro da Sé</span>
+        </a>
+            <nav id="navigation">
+            <a href="#agenda">Agenda</a>
+            <a href="#coro">O Coro</a>
+            <a href="#equipa">Equipa</a>
+            <a href="#vagas">Audições</a>
+            <a href="#contactos">Contactos</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="inicio">
+            <svg class="logo" viewBox="0 0 440 250" role="img" aria-label="Coro da Sé Catedral Porto">
+                <g stroke="#999" stroke-width="1">
+                    <path d="M10 78h110M10 90h110M10 102h110M10 114h110M10 126h110M320 78h110M320 90h110M320 102h110M320 114h110M320 126h110"/>
+                </g>
+                <circle cx="70" cy="88" r="7" fill="#26A9E0"/>
+                <circle cx="35" cy="102" r="4" fill="#8B247A"/>
+                <circle cx="52" cy="122" r="5" fill="#FF0000"/>
+                <circle cx="385" cy="90" r="4" fill="#FF0000"/>
+                <circle cx="360" cy="114" r="7" fill="#26A9E0"/>
+                <circle cx="410" cy="102" r="4" fill="#8B247A"/>
+                <use href="#ros" x="110" y="0" width="220" height="220"/>
+                <text x="220" y="212" text-anchor="middle" font-size="31" fill="#fff">CORO DA SÉ CATEDRAL</text>
+                <text x="220" y="243" text-anchor="middle" font-size="22" fill="#c25bb0">PORTO</text>
+            </svg>
+            <p class="lead">Música sacra e coral na Sé Catedral do Porto, entre a luz da rosácea e a harmonia das vozes.</p>
+            <div class="btns">
+                <a class="btn f" href="#agenda">Ver agenda</a>
+                <a class="btn" href="#contactos">Contactos</a>
+            </div>
+        </section>
+
+        <div class="bar" aria-hidden="true">
+            <i style="background:#000"></i>
+            <i style="background:#4C237E"></i>
+            <i style="background:#8B247A"></i>
+            <i style="background:#FF0000"></i>
+            <i style="background:#26A9E0"></i>
+        </div>
+
+        <aside class="dest" id="destaque" aria-label="Próximo concerto">
+            <div class="w">
+                <div>
+                    <small>Próximo concerto</small>
+                    <h3 id="featured-title"></h3>
+                    <div class="dest-info" id="featured-meta"></div>
+                </div>
+                <a class="btn f" href="#agenda">Programa completo</a>
+            </div>
+        </aside>
+
+        <section id="agenda">
+            <div class="w">
+                <h2>Agenda</h2>
+                <div class="tabs" role="group" aria-label="Filtrar agenda">
+                    <button class="tab" id="tab-upcoming" aria-pressed="true">Próximos concertos</button>
+                    <button class="tab" id="tab-archive" aria-pressed="false">Arquivo</button>
+                </div>
+                <div id="list"></div>
+            </div>
+        </section>
+
+        <section id="coro" class="alt">
+            <div class="w two">
+                <div>
+                    <h2>O Coro</h2>
+                    <p>O Coro da Sé Catedral do Porto dedica-se ao repertório sacro e coral, acompanhando a vida litúrgica da Catedral e apresentando concertos abertos à cidade.</p>
+                    <p>A sua identidade nasce da rosácea da Sé: a luz que se torna cor, tão intangível como a música. <em>[Substituir por história e factos relevantes do Coro.]</em></p>
+                </div>
+                <div class="card" style="align-self:start">
+                    <h3>Em poucas palavras</h3>
+                    <p>Fundação: <em>[ano]</em><br>Sede: Sé Catedral do Porto<br>Repertório: música sacra, coral e instrumental</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="equipa">
+            <div class="w">
+                <h2>Equipa</h2>
+                <h3>Direção e coordenação</h3>
+                <div class="grid" id="direction-team"></div>
+                <h3 style="margin-top:44px">Equipa artística</h3>
+                <div class="grid" id="artistic-team"></div>
+            </div>
+        </section>
+
+        <section id="vagas" class="vagas">
+            <div class="w">
+                <h2>Vagas e audições</h2>
+                <div class="box">
+                    <h3>Sem audições abertas</h3>
+                    <p style="color:#ccc">Quando o Coro abrir vagas ou audições, a informação (naipes, datas e como candidatar-se) será publicada aqui.</p>
+                    <a class="btn" href="#contactos">Manifestar interesse</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="contactos">
+            <div class="w two ct">
+                <div>
+                    <h2>Contactos</h2>
+                    <ul>
+                        <li><small>E-mail institucional</small><a href="#">[email do Coro]</a></li>
+                        <li><small>Redes sociais</small><a href="#">Instagram</a> · <a href="#">Facebook</a> · <a href="#">YouTube</a></li>
+                        <li><small>Casa do Coro</small>[Morada], Porto</li>
+                    </ul>
+                </div>
+                <div class="map">
+                    <h3 style="margin:0">Onde estamos</h3>
+                    <p style="margin:4px 0 0">Sé Catedral do Porto, Terreiro da Sé, 4050-573 Porto</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>© Coro da Sé Catedral do Porto, 2026 · Todos os direitos reservados</footer>
+</body>
+</html>
